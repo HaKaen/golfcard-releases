@@ -2,6 +2,11 @@
 
 All notable releases of **Golfcard** are documented in this file.
 
+## [v0.3.0] - 2026-12-18
+
+### Changed
+- **New app icon:** Replaced the default launcher icon with a custom tactile 3D Golfcard scorecard & golf ball icon, complete with Android adaptive layers (transparent foreground + fairway green `#176b4d` background) and an Android 13+ Material You monochrome themed icon.
+
 ## [v0.2.0] - 2026-12-18
 
 ### Added
