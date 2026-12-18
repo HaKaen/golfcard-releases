@@ -2,6 +2,12 @@
 
 All notable releases of **Golfcard** are documented in this file.
 
+## [v0.2.0] - 2026-12-18
+
+### Added
+- **JSON backup & restore:** Export all courses, players (handicap indexes, tees, favorites, play counts), game history, active round drafts, and language preferences to `Downloads/Golfcard/golfcard-backup-YYYY-MM-DD_HHmmss.json`, with an option to share the file.
+- **Automatic backup discovery:** The Import screen automatically lists local `golfcard-backup-*.json` files newest-first (highlighting the latest backup), previews item counts before restoring, and includes a file browser pre-focused on `Downloads/Golfcard` for migrating from older installs or another device.
+
 ## [v0.1.0] - 2026-12-15
 
 Initial official release (`com.kaze.golfcard`).
