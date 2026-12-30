@@ -2,6 +2,13 @@
 
 All notable releases of **Golfcard** are documented in this file.
 
+## [v0.5.1] - 2026-12-30
+
+### Changed
+- **Scramble 2v2 net lead `Score`:** Replaced the raw `Pts` column in the live hole recap with `Score`, displaying the net match lead for the leading team (`+1` / `—`, or `0` when tied).
+- **Hi-Low 2v2 (2 balles) `Points | Birdies | Score`:** Renamed and clarified the live hole recap columns so `Points` shows net low/high ball points excluding bonuses, `Birdies` shows gross birdie/eagle bonus points, and `Score` shows the net lead between the two teams' totals (`+X` / `—`, or `0` when tied).
+- **Cleaner team labels on scorecards & recaps:** Removed the redundant `Team 1` / `Team 2` (`Équipe 1` / `Équipe 2`) prefixes in favor of showing both player names (and handicaps) directly.
+
 ## [v0.5.0] - 2026-12-30
 
 ### Added
