@@ -2,6 +2,18 @@
 
 All notable releases of **Golfcard** are documented in this file.
 
+## [v0.5.0] - 2026-12-30
+
+### Added
+- **Unified live hole recap table:** Replaced the per-player/per-team recap cards below each hole with a single compact `SCORE` table showing cumulative gross (`Brut`) and net (`Net`) scores alongside mode-specific columns:
+  - **Vs par:** `Brut`, `Net`, `SF`
+  - **Chouette:** `Brut`, `Net`, `SF`, `Chouette` (sorted by standings)
+  - **Scramble 2v2:** `Brut`, `Net`, `SF`, `Pts` (when handicaps are enabled; `Brut`, `Pts` in gross mode)
+  - **Hi-Low 2v2 (2 balles):** `Brut` (gross low/high ball points), `Birdies` (birdie/eagle bonus points), `Net` (total net points with `+X` lead badge)
+
+### Changed
+- **Scramble 2v2 handicap strokes against par:** When Scramble handicaps are enabled, each team now receives its full WHS team handicap strokes against par on the hardest holes (matching Chouette, Vs par, and Hi-Low), keeping stroke badges, Net, Stableford (`SF`), and match-play points aligned.
+
 ## [v0.4.0] - 2026-12-30
 
 ### Added
