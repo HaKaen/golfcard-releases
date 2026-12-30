@@ -2,6 +2,14 @@
 
 All notable releases of **Golfcard** are documented in this file.
 
+## [v0.4.0] - 2026-12-30
+
+### Added
+- **Optional Scramble 2v2 handicaps & Slope/SSS:** Added a *"Use handicaps for Scramble"* option in round setup using the official WHS 2-player Scramble formula (`35%` lower + `15%` higher playing handicap, after optional Slope/SSS tee adjustment), with a live team handicap & stroke-difference preview, net hole scoring, `-1` stroke badges, and round draft persistence.
+
+### Fixed
+- **Hi-Low 2v2 handicap display:** Player raw indexes and Slope/SSS-adjusted course handicaps now display in parentheses next to each player's name on the Hi-Low scoring screen, matching Chouette and Vs par.
+
 ## [v0.3.0] - 2026-12-18
 
 ### Changed
